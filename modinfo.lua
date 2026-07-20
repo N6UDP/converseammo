@@ -1,6 +1,6 @@
 meta =
 {
-    id = "converseammo",
+    id = "3768223399",
     name = "ConserveAmmo",
     title = "Conserve Ammo",
     type = "mod",
