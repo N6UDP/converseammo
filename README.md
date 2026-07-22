@@ -26,8 +26,17 @@ shaft is re-enabled. An empty tube can't fire — no ammo is wasted or destroyed
 
 - `modinfo.lua`
 - `data/scripts/entity/converseammo.lua` — main ship script (server logic + interaction UI)
-- `data/scripts/lib/defaultscripts.lua` — merge: attaches the controller to ships
+- `data/scripts/entity/transfercrewgoods.lua` — merge: attaches the controller to every
+  ship (new *and* existing) via `transfercrewgoods.initialize`, which re-runs on load
 - `data/scripts/player/map/mapcommands.lua` — merge: adds the two map command-bar orders
 
-The two `data/scripts/...` files under `lib/` and `player/map/` are **merge files**: they
-share vanilla's file scope and wrap/extend it, so keep them in sync with the game version.
+The two `transfercrewgoods.lua` / `mapcommands.lua` files are **merge files**: they share
+vanilla's file scope and wrap/extend it, so keep them in sync with the game version.
+
+## Accessing it
+
+- **Conserve Ammo window / per-shaft toggles:** interact with one of your ships (the same
+  interaction that shows "Crew & Cargo") — including the ship you're piloting. A torpedo
+  launcher is required, or the entry is hidden.
+- **Map command-bar orders:** in the tactical galaxy map, select a captained owned ship;
+  the Disable/Enable Torpedoes buttons appear alongside Patrol/Attack/etc.

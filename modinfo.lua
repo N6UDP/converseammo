@@ -8,7 +8,7 @@ meta =
 
 Conserved shafts are kept empty (their torpedoes are moved safely into torpedo storage and restored when re-enabled), so nothing is ever wasted. Applies to player- and alliance-owned ships.]],
     authors = {"lburton"},
-    version = "0.1",
+    version = "0.2",
     dependencies = {
         {id = "Avorion", max = "2.5.13"}
     },
